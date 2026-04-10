@@ -19,10 +19,10 @@ export default function RootLayout({
             <a href="/" className="font-bold text-blue-800 text-lg">
               BizCards
             </a>
-            <a href="/about" className="text-gray-600 hover:text-blue-600">
+            <a href="/about" className="font-bold text-gray-600 hover:text-blue-600">
               About
             </a>
-            <a href="/contact" className="text-gray-600 hover:text-blue-600">
+            <a href="/contact" className="font-bold text-gray-600 hover:text-blue-600">
               Contact Us
             </a>
           </div>
