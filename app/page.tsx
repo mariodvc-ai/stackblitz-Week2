@@ -18,9 +18,9 @@ interface Card {
 
 const cards: Card[] = [
   {
-    name: 'Maria Garcia',
+    name: 'Mario Tejada',
     title: 'Web Developer',
-    company: 'Garcia Digital',
+    company: 'Tejada Digital',
     phone: '(925) 555-0101',
     email: 'maria@garciadigital.com',
     website: 'https://garciadigital.com',
