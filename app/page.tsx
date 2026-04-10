@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react';
 import { generatePerson } from './generatePerson';
 
 // =============================================================
-// 1. DATA & INTERFACES (Global Scope) test
+// 1. DATA & INTERFACES (Global Scope) 
 // =============================================================
 interface Card {
   name: string;
