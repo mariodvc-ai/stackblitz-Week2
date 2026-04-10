@@ -27,7 +27,7 @@ const cards: Card[] = [
     category: 'Technology',
   },
   {
-    name: 'Jennifer Ann Tejada',
+    name: 'Jennifer Tejada',
     title: 'Licensed Acupuncturist',
     company: 'Harmony Wellness Center',
     phone: '(925) 555-0202',
